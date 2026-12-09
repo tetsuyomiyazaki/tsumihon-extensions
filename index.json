@@ -1,8 +1,8 @@
 {
   "repository": {
     "name": "Community Extensions (unofficial)",
-    "version": "1.2.0",
-    "lastUpdated": "2026-09-06T13:40:32Z",
+    "version": "1.2.1",
+    "lastUpdated": "2026-12-09T11:00:00Z",
     "description": "Unofficial community extension repository for the Tsumihon app"
   },
   "webImportHosts": [
@@ -10,7 +10,8 @@
     "dlsite.com",
     "dmm.co.jp",
     "toranoana.jp",
-    "booth.pm"
+    "booth.pm",
+    "suruga-ya.jp"
   ],
   "extensions": [
     {
