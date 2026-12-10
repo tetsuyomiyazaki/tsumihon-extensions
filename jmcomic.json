@@ -1,0 +1,76 @@
+{
+  "id": "jmcomic",
+  "name": "JMComic",
+  "description": "Chinese manga and doujinshi archive with dynamic mirror failover",
+  "version": "1.0.0",
+  "author": "tetsuyomiyazaki",
+  "authorUrl": null,
+  "icon": "auto_stories",
+  "category": "aggregator",
+  "baseUrl": "https://www.cdnutc.club",
+  "hosts": [
+    "18comic.vip",
+    "18comic.org",
+    "jmcomic-zzz.one",
+    "jmcomic-zzz.org",
+    "www.cdnutc.club",
+    "www.cdnutc.cc",
+    "www.cdngwc.net",
+    "www.cdngwc.club"
+  ],
+  "capabilities": {
+    "supportsSearch": true,
+    "supportsGetById": true,
+    "requiresAuth": false,
+    "supportsPagination": true,
+    "supportsImageSearch": false,
+    "supportsIsbnScan": false,
+    "requiresConfiguration": false,
+    "supportsReading": true,
+    "supportsDownload": true,
+    "supportsOnlineReading": true,
+    "requiresCorsProxy": false
+  },
+  "apiConfig": {
+    "type": "jmcomic_api",
+    "endpoints": {
+      "setting": "/setting",
+      "search": "/search",
+      "album": "/album",
+      "chapter": "/chapter"
+    },
+    "fallbackUrls": [
+      "https://www.cdnutc.club",
+      "https://www.cdnutc.cc",
+      "https://www.cdngwc.net",
+      "https://www.cdngwc.club"
+    ],
+    "options": {
+      "appVersion": "2.0.13",
+      "imageBaseUrl": "https://cdn-msp.jmapiproxy1.cc"
+    }
+  },
+  "settings": {
+    "type": "generic",
+    "fields": [
+      {
+        "key": "customDomain",
+        "type": "url",
+        "label": "Custom API Domain",
+        "hint": "Optional HTTPS mirror override",
+        "required": false
+      },
+      {
+        "key": "imageBaseUrl",
+        "type": "url",
+        "label": "Custom Image CDN",
+        "hint": "Optional HTTPS image host override",
+        "required": false
+      }
+    ]
+  },
+  "minAppVersion": "1.0.0",
+  "mature": true,
+  "appStoreSafe": true,
+  "visibility": "public"
+}

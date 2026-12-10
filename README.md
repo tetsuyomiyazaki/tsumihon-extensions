@@ -62,6 +62,8 @@ your login for it is kept.
 | **Chaika** | Panda archive mirror with comprehensive search |
 | **Hdoujin** | Aggregator and archive |
 | **Doujinshi.info** | Database with multilingual metadata |
+| **Pixiv** | Illustration and manga community with tag autocomplete (optional PHPSESSID) |
+| **JMComic** | Chinese manga and doujinshi archive with dynamic mirror failover |
 
 ### Reference and ISBN
 

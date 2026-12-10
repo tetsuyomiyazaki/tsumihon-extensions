@@ -1,8 +1,8 @@
 {
   "repository": {
     "name": "Community Extensions (unofficial)",
-    "version": "1.2.1",
-    "lastUpdated": "2026-12-09T11:00:00Z",
+    "version": "1.3.0",
+    "lastUpdated": "2026-12-10T02:23:45Z",
     "description": "Unofficial community extension repository for the Tsumihon app"
   },
   "webImportHosts": [
@@ -11,7 +11,23 @@
     "dmm.co.jp",
     "toranoana.jp",
     "booth.pm",
-    "suruga-ya.jp"
+    "suruga-ya.jp",
+    "wnacg.com",
+    "wnacg.org",
+    "wnacg.ru",
+    "mandarake.co.jp",
+    "lashinbang.com",
+    "alice-books.com",
+    "comiczin.jp",
+    "getchu.com",
+    "fanbox.cc",
+    "fantia.jp",
+    "ci-en.net",
+    "fakku.net",
+    "irodoricomics.com",
+    "danbooru.donmai.us",
+    "yande.re",
+    "gelbooru.com"
   ],
   "extensions": [
     {
@@ -164,6 +180,32 @@
       "downloadUrl": "https://raw.githubusercontent.com/tetsuyomiyazaki/tsumihon-extensions/main/ndl.json",
       "appStoreSafe": true,
       "visibility": "private"
+    },
+    {
+      "id": "pixiv",
+      "name": "Pixiv",
+      "description": "Japanese illustration and manga community with tag autocomplete (optional PHPSESSID for R18)",
+      "version": "1.0.0",
+      "author": "tetsuyomiyazaki",
+      "icon": "collections_bookmark",
+      "category": "aggregator",
+      "downloadUrl": "https://raw.githubusercontent.com/tetsuyomiyazaki/tsumihon-extensions/main/pixiv.json",
+      "mature": true,
+      "appStoreSafe": true,
+      "visibility": "public"
+    },
+    {
+      "id": "jmcomic",
+      "name": "JMComic",
+      "description": "Chinese manga and doujinshi archive with dynamic mirror failover",
+      "version": "1.0.0",
+      "author": "tetsuyomiyazaki",
+      "icon": "auto_stories",
+      "category": "aggregator",
+      "downloadUrl": "https://raw.githubusercontent.com/tetsuyomiyazaki/tsumihon-extensions/main/jmcomic.json",
+      "mature": true,
+      "appStoreSafe": true,
+      "visibility": "public"
     }
   ]
 }

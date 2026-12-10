@@ -1,0 +1,91 @@
+{
+  "id": "pixiv",
+  "name": "Pixiv",
+  "description": "Japanese illustration and manga community with tag autocomplete (optional PHPSESSID for R18)",
+  "version": "1.0.0",
+  "author": "tetsuyomiyazaki",
+  "authorUrl": null,
+  "icon": "collections_bookmark",
+  "category": "aggregator",
+  "baseUrl": "https://www.pixiv.net",
+  "hosts": [
+    "pixiv.net",
+    "www.pixiv.net"
+  ],
+  "cookieHosts": [
+    "pixiv.net",
+    "www.pixiv.net",
+    "accounts.pixiv.net",
+    "i.pximg.net"
+  ],
+  "capabilities": {
+    "supportsSearch": true,
+    "supportsGetById": true,
+    "requiresAuth": false,
+    "supportsPagination": true,
+    "supportsImageSearch": false,
+    "supportsIsbnScan": false,
+    "requiresConfiguration": false,
+    "supportsReading": true,
+    "supportsDownload": true,
+    "supportsOnlineReading": true,
+    "requiresCorsProxy": false
+  },
+  "apiConfig": {
+    "type": "pixiv_api",
+    "endpoints": {
+      "search": "/ajax/search/manga/{word}",
+      "getById": "/ajax/illust/{id}",
+      "pages": "/ajax/illust/{id}/pages",
+      "autocomplete": "/rpc/cps.php"
+    }
+  },
+  "settings": {
+    "type": "generic",
+    "fields": [
+      {
+        "key": "phpSessId",
+        "type": "password",
+        "label": "PHPSESSID",
+        "hint": "Optional session cookie for R18 and account access",
+        "required": false
+      },
+      {
+        "key": "includeR18",
+        "type": "bool",
+        "label": "Include R18",
+        "hint": "Requires a valid PHPSESSID cookie",
+        "required": false,
+        "defaultValue": false
+      },
+      {
+        "key": "searchType",
+        "type": "select",
+        "label": "Search Type",
+        "hint": "Search manga only or all artworks",
+        "required": false,
+        "defaultValue": "manga",
+        "options": [
+          "manga",
+          "artworks"
+        ]
+      },
+      {
+        "key": "imageQuality",
+        "type": "select",
+        "label": "Image Quality",
+        "hint": "Reader page image quality",
+        "required": false,
+        "defaultValue": "original",
+        "options": [
+          "original",
+          "regular"
+        ]
+      }
+    ]
+  },
+  "minAppVersion": "1.0.0",
+  "mature": true,
+  "appStoreSafe": true,
+  "visibility": "public"
+}
