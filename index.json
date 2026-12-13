@@ -32,7 +32,7 @@
       "id": "schale",
       "name": "Schale Network",
       "description": "Schale-engine doujinshi archive: HDoujin first, Schale mirrors as automatic fallback",
-      "version": "1.4.0",
+      "version": "1.4.1",
       "author": "tetsuyomiyazaki",
       "icon": "cloud_sync",
       "category": "aggregator",
