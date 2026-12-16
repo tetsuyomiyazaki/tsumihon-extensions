@@ -55,12 +55,11 @@ your login for it is kept.
 
 | Source | Notes |
 |---|---|
-| **Schale Network** | Multi-mirror archive network with automatic fallback |
+| **Koakuma** | Doujinshi and manga archive (koakuma.moe / koakuma.si) |
 | **E-Hentai** | Large archive; supports ExHentai when you supply cookies |
 | **nHentai** | Doujinshi and manga aggregator |
 | **Hitomi.la** | Gallery search and browsing |
 | **Chaika** | Panda archive mirror with comprehensive search |
-| **Hdoujin** | Aggregator and archive |
 | **Doujinshi.info** | Database with multilingual metadata |
 | **Pixiv** | Illustration and manga community with tag autocomplete (optional PHPSESSID) |
 | **JMComic** | Chinese manga and doujinshi archive with dynamic mirror failover |
@@ -86,20 +85,20 @@ answer ISBN scans; the other two are reference databases.
 ## Index and manifests
 
 `index.json` lists every published source; each entry points at a manifest file
-in this repository (for example [`schale.json`](schale.json)), which holds the
+in this repository (for example [`koakuma.json`](koakuma.json)), which holds the
 actual source definition. An index entry looks like this:
 
 ```jsonc
 {
-  "id": "schale",
-  "name": "Schale Network",
+  "id": "koakuma",
+  "name": "Koakuma",
   "description": "Multi-mirror doujinshi archive network with automatic fallback",
   "version": "1.3.1",
   "author": "tetsuyomiyazaki",     // whoever wrote the source
   "icon": "cloud_sync",            // a Material icon name
   "category": "aggregator",        // aggregator | reference | self_hosted
   "mature": true,                  // hidden until "Show mature sources" is on
-  "downloadUrl": "https://raw.githubusercontent.com/…/schale.json",
+  "downloadUrl": "https://raw.githubusercontent.com/…/koakuma.json",
   "visibility": "public"           // public | private | selfhosted
 }
 ```

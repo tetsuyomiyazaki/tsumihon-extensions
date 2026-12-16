@@ -31,28 +31,12 @@
     {
       "id": "koakuma",
       "name": "Koakuma",
-      "description": "Doujinshi and manga archive (formerly NiyaNiya / Schale Network and HDoujin)",
+      "description": "Doujinshi and manga archive (koakuma.moe / koakuma.si)",
       "version": "1.0.0",
       "author": "tetsuyomiyazaki",
       "icon": "cloud_sync",
       "category": "aggregator",
       "downloadUrl": "https://raw.githubusercontent.com/tetsuyomiyazaki/tsumihon-extensions/main/koakuma.json",
-      "mature": true,
-      "appStoreSafe": true,
-      "visibility": "public"
-    },
-    {
-      "id": "schale",
-      "name": "Schale Network",
-      "description": "Schale-engine doujinshi archive: HDoujin first, Schale mirrors as automatic fallback",
-      "version": "1.4.2",
-      "retired": true,
-      "retiredAt": "2026-12-17",
-      "retiredReason": "NiyaNiya / Schale Network and HDoujin have moved to Koakuma (koakuma.moe / koakuma.si). Install the Koakuma extension instead.",
-      "author": "tetsuyomiyazaki",
-      "icon": "cloud_sync",
-      "category": "aggregator",
-      "downloadUrl": "https://raw.githubusercontent.com/tetsuyomiyazaki/tsumihon-extensions/main/schale.json",
       "mature": true,
       "appStoreSafe": true,
       "visibility": "public"
@@ -92,22 +76,6 @@
       "icon": "library_books",
       "category": "aggregator",
       "downloadUrl": "https://raw.githubusercontent.com/tetsuyomiyazaki/tsumihon-extensions/main/doujinshi.json",
-      "mature": true,
-      "appStoreSafe": true,
-      "visibility": "public"
-    },
-    {
-      "id": "hdoujin",
-      "name": "Hdoujin",
-      "description": "Doujinshi aggregator and archive",
-      "version": "1.3.2",
-      "retired": true,
-      "retiredAt": "2026-12-17",
-      "retiredReason": "HDoujin and NiyaNiya / Schale Network have moved to Koakuma (koakuma.moe / koakuma.si). Install the Koakuma extension instead.",
-      "author": "tetsuyomiyazaki",
-      "icon": "collections_bookmark",
-      "category": "aggregator",
-      "downloadUrl": "https://raw.githubusercontent.com/tetsuyomiyazaki/tsumihon-extensions/main/hdoujin.json",
       "mature": true,
       "appStoreSafe": true,
       "visibility": "public"
@@ -224,5 +192,6 @@
       "appStoreSafe": true,
       "visibility": "public"
     }
-  ]
+  ],
+  "version": "1.5.0"
 }

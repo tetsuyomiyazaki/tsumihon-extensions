@@ -1,7 +1,7 @@
 {
   "id": "koakuma",
   "name": "Koakuma",
-  "description": "Doujinshi and manga archive (formerly NiyaNiya / Schale Network and HDoujin)",
+  "description": "Doujinshi and manga archive (koakuma.moe / koakuma.si)",
   "version": "1.0.0",
   "author": "tetsuyomiyazaki",
   "authorUrl": null,
@@ -11,9 +11,6 @@
   "hosts": [
     "koakuma.moe",
     "koakuma.si",
-    "niyaniya.moe",
-    "schale.network",
-    "hdoujin.org",
     "anchira.to",
     "gehenna.jp",
     "shupogaki.moe",
