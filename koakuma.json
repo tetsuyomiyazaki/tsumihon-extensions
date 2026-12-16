@@ -1,0 +1,53 @@
+{
+  "id": "koakuma",
+  "name": "Koakuma",
+  "description": "Doujinshi and manga archive (formerly NiyaNiya / Schale Network and HDoujin)",
+  "version": "1.0.0",
+  "author": "tetsuyomiyazaki",
+  "authorUrl": null,
+  "icon": "cloud_sync",
+  "category": "aggregator",
+  "baseUrl": "https://koakuma.moe",
+  "hosts": [
+    "koakuma.moe",
+    "koakuma.si",
+    "niyaniya.moe",
+    "schale.network",
+    "hdoujin.org",
+    "anchira.to",
+    "gehenna.jp",
+    "shupogaki.moe",
+    "hoshino.one"
+  ],
+  "capabilities": {
+    "supportsSearch": true,
+    "supportsGetById": true,
+    "requiresAuth": false,
+    "supportsPagination": true,
+    "supportsImageSearch": false,
+    "supportsIsbnScan": false,
+    "requiresConfiguration": false,
+    "supportsReading": false,
+    "requiresCorsProxy": false
+  },
+  "apiConfig": {
+    "type": "koakuma_api",
+    "endpoints": {
+      "search": "/api/v1/galleries",
+      "getById": "/api/v1/galleries/{id}",
+      "favorites": "/api/v1/me/favorites",
+      "collections": "/api/v1/collections"
+    },
+    "fallbackUrls": [
+      "https://koakuma.moe",
+      "https://koakuma.si"
+    ]
+  },
+  "settings": {
+    "type": "none"
+  },
+  "minAppVersion": "1.0.0",
+  "mature": true,
+  "appStoreSafe": true,
+  "visibility": "public"
+}
